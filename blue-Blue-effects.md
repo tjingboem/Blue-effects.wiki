@@ -2,7 +2,7 @@ Older effects committed to BlueShare (of the program Blue by Steven Yi) do not a
 I reworked them and now meet my personal standard, they work/act just like all the effects i have committed to BlueShare in the past few years. And - more importantly - they should all work with the latest Blue.
 
 My standard:
-- rework i-rate to i(k-rate) if possible so Automation Lines are available
+- rework i-rate to i(k-rate) if possible so Automation Lines become available
 - all effects have the same light blue color
 - all effects have on/off switch in upper left corner
 - all effects must be small but clear as they should not take up too much space (clutter)
