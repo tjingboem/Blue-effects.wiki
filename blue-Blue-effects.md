@@ -4,6 +4,7 @@ I reworked them and now meet my personal standard, they work/act just like all t
 Standardization of the effects:
 - rework i-rate to i(k-rate) if possible so Automation Lines become available
 - all effects have the same light blue color
+- 3rd party effects have the grey colro - see text below
 - all effects have on/off switch in upper left corner
 - all effects must be small but clear as they should not take up too much space (clutter)
 
