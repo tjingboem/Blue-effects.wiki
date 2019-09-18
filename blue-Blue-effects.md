@@ -9,3 +9,13 @@ Standardization of the effects:
 
 ![Blue effects](http://members.home.nl/mag.knevel/ImagePlayer/effects.png)
 
+
+***
+
+The effects using "normal" Csound code have the turquoise color. 
+
+![normal effects](http://members.home.nl/mag.knevel/effects/normal_effect.png)
+
+3rd party effects, using Csound code from non- official sources like the ones from https://csound-plugins.github.io/csound-plugins/index.html, and an opcode that allows the use of JSFX code (Reaper plugins), and some ladspa plugins implemented into Csound via the DSSI opcodes - they all have the grey color.
+
+![3rd effects](http://members.home.nl/mag.knevel/effects/3rdparty_effect.png)
