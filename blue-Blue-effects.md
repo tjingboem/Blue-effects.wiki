@@ -7,6 +7,7 @@ Standardization of the effects:
 - 3rd party effects have the grey colro - see text below
 - all effects have on/off switch in upper left corner
 - all effects must be small but clear as they should not take up too much space (clutter)
+- description of the effect in Comments
 
 ![Blue effects](http://members.home.nl/mag.knevel/ImagePlayer/effects.png)
 
